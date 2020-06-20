@@ -20,7 +20,9 @@
 ### ** CRUD >> CREATE product**
 ![슬라이드9](https://user-images.githubusercontent.com/43717658/85205218-e216ef00-b354-11ea-8176-87d11f0e1288.JPG)
 ![슬라이드10](https://user-images.githubusercontent.com/43717658/85205220-e3481c00-b354-11ea-8fc8-c2badb5beedd.JPG)
-### ** actuator를 통해 URL Mapping 정보 확인**
+
+## actuator를 통해 URL Mapping 정보 확인
+
 ![슬라이드11](https://user-images.githubusercontent.com/43717658/85205223-e4794900-b354-11ea-9aad-872ff3c6d7c7.JPG)
 ![슬라이드12](https://user-images.githubusercontent.com/43717658/85205225-e6430c80-b354-11ea-93d6-4eef7fcf477b.JPG)
 ![슬라이드13](https://user-images.githubusercontent.com/43717658/85205228-e8a56680-b354-11ea-8525-b49bf60c16d8.JPG)
